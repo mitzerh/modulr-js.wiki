@@ -25,7 +25,7 @@ Why not just use RequireJS?
 
 A large-scale development implementation example, at my current employment where we have to maintain multiple sites and sharing a global/shared file, site/channel file, and template specific files. 
 
-```
+```html
 <!-- global files shared across multiple applications -->
 <script src="//cdn.staticdomain.com/js/global.min.js"></script>
 <!-- site #1 specific code -->
@@ -34,7 +34,7 @@ A large-scale development implementation example, at my current employment where
 <script src="//cdn.staticdomain.com/js/pages/articles.min.js"></script>
 ```
 
-> **Why do you have to separate files? Can't you just aggregate them all like how r.js does it for RequireJS?**
+> **Why do you have to separate files? Can you just aggregate them all like how r.js does it for RequireJS?**
 > One of the very important reasons why, is CDN delivery. As with all very high traffic sites,
 >  caching is critical. In separating files, we can ensure that updates to code can propagate 
 >  consistently in the CDN network. Multiple files mitigate the risk of site-wide issues in an 
