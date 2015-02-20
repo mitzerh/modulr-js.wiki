@@ -6,7 +6,7 @@ The demo of a basic and _multi-package_ application is found in this repository.
 
 ## Running the demo
 
-The easiest way is through running node `http-server`. 
+The easiest way is via running node `http-server`. 
 
 Install:
 
