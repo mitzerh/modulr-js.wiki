@@ -22,8 +22,8 @@ basic/
      - app/
          + models/
          + modules/
-         main.js         			   
-     bootstrap.js         
+         - main.js         			   
+     - bootstrap.js         
 ```
 
 You can go all out and do an MVC folder structure, but the idea behind **Modul R** is creating packages. You don't have to put all your eggs in one basket! 
