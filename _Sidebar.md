@@ -7,3 +7,5 @@
   * [[Examples]]
   * [[Configuration]]
 * [[Modules]]
+  * [[Define]]
+  * [[Require]]
