@@ -5,3 +5,4 @@
   * [[Boilerplate Structure Basics]]
   * [[Bootstrap File]]
   * [[Examples]]
+  * [[Configuration]]
