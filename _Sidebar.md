@@ -2,10 +2,11 @@
 
 * [[Home]]
 * [[Getting Started]]
-  * [[Boilerplate Structure Basics]]
+  * [Structure Basics](Boilerplate Structure Basics)
   * [[Bootstrap File]]
   * [[Examples]]
   * [[Configuration]]
 * [[Modules]]
-  * [[Define]]
-  * [[Require]]
+  * [Modulr.define](Define)
+  * [Modulr.require](Require)
+  * [Recommendations](Module Code Recommendations)
