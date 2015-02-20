@@ -27,4 +27,4 @@ var basic = Modulr.config({
 });
 ```
 
-A detailed breakdown of configuration properties will be at **#configuration**.
+A detailed breakdown of configuration properties will be at [[Configuration]].
