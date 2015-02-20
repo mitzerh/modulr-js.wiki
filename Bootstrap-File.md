@@ -6,9 +6,13 @@ Here is a basic bootstrap configuration:
 
 ```javascript
 var basic = Modulr.config({
+    // package instance name
     instance: "basic",
+    // domain used for your js assets
     baseDomain: "http://my.domain.com",
+    // base path for your package
     baseUrl: "/js/basic/app",
+    // shimmed files
     shim: {
         "jquery": {
             src: "//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js",
@@ -23,4 +27,4 @@ var basic = Modulr.config({
 });
 ```
 
-See **#configuration** for a detailed breakdown of configuration properties.
+A detailed breakdown of configuration properties will be at **#configuration**.
