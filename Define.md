@@ -24,6 +24,14 @@ Modulr.define("[instanceId]:[moduleId]", [dependencyArray], [callabckFunction]);
 
   **A:** You don't have to complicate things with having to run a separate build process (**r.js**) with another set of configuration to **#optimize**.
 
+* **`dependencyArray`**
+
+  The array list of modules dependencies
+
+* **`callback`**
+
+  **(optional)** The callback function to run
+
 **2. Using the variable you have instantiated.**
 
 ```js
