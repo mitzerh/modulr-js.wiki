@@ -4,7 +4,7 @@ Instantiating a package is pretty straight forward. This is an important file as
 
 Here is a basic bootstrap configuration:
 
-```js
+```javascript
 var basic = Modulr.config({
     instance: "basic",
     baseDomain: "http://my.domain.com",
