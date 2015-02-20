@@ -22,7 +22,7 @@ Modulr.define("[instanceId]:[moduleId]", [dependencyArray], [callabckFunction]);
 
   **Q:** What's the advantage of having to explicitly name my modules vs. AMDJS/RequireJS?
 
-  **A:** You don't have to complicate things with having to run a separate build process (**r.js**) with another set of configuration to **#optimize**.
+  **A:** You don't have to complicate things with having to run a separate build process (**r.js**) with another set of configuration to [optimize](Optimization).
 
 * **`dependencyArray`**
 
