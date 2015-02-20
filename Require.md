@@ -1,6 +1,6 @@
 ## Requiring Modules
 
-Require is pretty straight-forward, nothing different from RequireJS.
+Require is pretty straight-forward, nothing different from AMDJS/RequireJS.
 
 ```js
 // using Modulr.require
