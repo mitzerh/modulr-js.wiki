@@ -1,2 +1,4 @@
+### Contents
+
 * [[Home]]
 * [[Getting Started]]
