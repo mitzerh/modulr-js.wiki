@@ -23,6 +23,6 @@ It is recommended to be at the same level as the `bootstrap.js` file and contain
 
 ### `app/modules` and `app/models`
 
-One would ask, Why just go MVC? We don't really need to over-complicate things. Essentially, for most development scenarios all we need is to identify pieces of content on our site (thus `modules`). Loosely defined, `models` can be a number of things related to data and it's manipulation. In most cases, we can even drop the `models` folder and we can just put the data logic together with `modules`.
+One would ask, Why not just go MVC? -- We don't really need to over-complicate things. Essentially, for most development scenarios all we need is to identify pieces of content on our site (thus `modules`). Loosely defined, `models` can be a number of things related to data and it's manipulation. In most cases, we can even drop the `models` folder and we can just put the data logic together with `modules`. But at the end of the day, it all depends on how you need to break down your code structure.
 
 
