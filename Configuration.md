@@ -30,7 +30,9 @@ baseUrl: "/projects/amd/packages/deep/levels/"
 
 * ###**`paths`**
 
-  **(optional)** Shortcuts to paths on your packages. Useful when the folder paths gets too long.
+  **(optional)** Shortcuts to paths in a package. Useful when the folder paths gets too long. 
+
+  _Note_ that shortcuts are only used for dependency references and not for defining the id of a module.
 
 ```js
 // recommendation: to avoid unwanted override,
@@ -38,5 +40,114 @@ baseUrl: "/projects/amd/packages/deep/levels/"
 // In this example, an @ character
 paths: {
     "@mods": "/path/to/my/modules/from/baseUrl/too-long/modules"
+    "@global-mods": "/projects/amd/packages/globals/app/modules",
 }
+```
+
+* ###**`shim`**
+
+  **(optional)** Defining non-amd scripts for use in the package.
+
+  Similar to RequireJS, but you don't need to define a separate path for a shim. You can simply define the source reference to the file you shim.
+
+```js
+shim: {
+    // shim urls not in your asset folder
+    "jquery": {
+        src: "//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js",
+        exports: "jQuery"
+    },
+    // dependency
+    "jquery.cookie": {
+        deps: ["jquery"],
+        src: "//cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+        exports: "jQuery.cookie"
+    },
+    // shim files in your asset folder
+    {
+        deps: ["jquery"],
+        src: "/mystatic/assets/js/jquery/plugin/awesome.js",
+        exports: "jQuery.fn.awesome"
+    }
+}
+```
+
+  **Q:** What if multiple packages will use the same file?
+
+  **A:** Only one instance of the shimmed file is loaded. Once the file is loaded, it will be used by all the other packages. And in an event where multiple bootstraps are executing while the file is still loading, a queue will handle the subsequent requests.
+
+* ###**`packages`**
+
+  **(optional)** Define other **Modul R** packages by referencing their bootstrap files.
+
+```js
+// format: "<instanceId>": "<bootstrapUrl>"
+// the package id must be the imported package's instance name
+packages: {
+    "plugins": "/projects/amd/packages/plugins/bootstrap.js",
+    "globals": "/projects/amd/packages/globals/bootstrap.js"
+}
+```
+
+  **Q:** Why can't I just name the packageId something else
+
+  **A:** That is what **Modul R** uses to check the list of packages, to verify that the imported package has been initialized.
+
+***
+
+  **Q:** What if the package is imported on multiple bootstraps
+
+  **A:** It will only get loaded once. The same concept with shim, or with any externally loaded scripts for that matter, a queue is created to ensure that there is no redundancy in loading the same file.
+
+***
+
+  **Q:** What if the `bootstrap.js` of an imported file is already part of an optimized/aggregated file that is on the page already?
+
+  **A:** **Modul R** will not load the `bootstrap.js` files of imported packages that have been instantiated already.
+
+## Example
+
+So a full example of all the configurations combined will look like:
+
+```js
+
+// instantiate my "ex.ample" package
+var sample = Modulr.config({
+    // the unique instanceId for this package
+    instance: "ex.ample",
+    // base domain where my js files are coming from
+    baseDomain: "//cdn.mysite.com/",
+    // base path to my application
+    baseUrl: "/projects/amd/packages/deep/levels/",
+    // import these packages
+    packages: {
+        "plugins": "/projects/amd/packages/plugins/bootstrap.js",
+        "globals": "/projects/amd/packages/globals/bootstrap.js"
+    }
+    // some shorthands to access long paths
+    paths: {
+        "@global-mods": "/projects/amd/packages/globals/app/modules",
+        "@global-views": "/projects/amd/packages/globals/app/views"
+    },
+    // non-amd files
+    shim: {
+        // jquery 1.11.2 @ google cdn
+        "jquery": {
+            src: "//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js",
+            exports: "jQuery"
+        },
+        // jquery cookie @ cloudflare cdn
+        "jquery.cookie": {
+            deps: ["jquery"],
+            src: "//cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
+            exports: "jQuery.cookie"
+        },
+        // an awesome jquery plugin!
+        {
+            deps: ["jquery"],
+            src: "/mystatic/assets/js/jquery/plugin/awesome.js",
+            exports: "jQuery.fn.awesome"
+        }
+    }
+});
 ```
