@@ -1,0 +1,17 @@
+# Recommendation Keynotes
+
+The example boilerplate path/file structure have some key points to take note of:
+
+### `bootstrap.js`
+   
+This file sets up the package configuration
+
+### `app/`
+
+It is recommended to be at the same level as the `bootstrap.js` file and contains all the scripts related to your package so it is easier to **#optimize** later on.
+
+### `app/modules` and `app/models`
+
+Why just go MVC? We don't really need to over-complicate things. Essentially, for most development scenarios all we need is to identify pieces of content on our site (thus `modules`). Loosely defined, `models` can be a number of things related to data and it's manipulation. In most cases, we can even drop the `models` folder and we can just put the data logic together with `modules`.
+
+
