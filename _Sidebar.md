@@ -4,8 +4,8 @@
 * [[Getting Started]]
   * [Structure Basics](Boilerplate Structure Basics)
   * [[Bootstrap File]]
-  * [[Examples]]
   * [[Configuration]]
+  * [[Examples]]
 * [[Modules]]
   * [Modulr.define](Define)
   * [Modulr.require](Require)
