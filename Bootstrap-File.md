@@ -22,3 +22,5 @@ var basic = Modulr.config({
     }
 });
 ```
+
+See **#configuration** for a detailed breakdown of configuration properties.
