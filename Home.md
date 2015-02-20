@@ -11,7 +11,7 @@ A quick rundown of the differences of **Modul R** based on the AMDJS documentati
 
 1. Module id's are defined explicitly; defining modules anonymously are not allowed.
 
-	> **Why:** One of the reasons Modul R is smaller in file size, is stripping out logic for figuring out the module identifier from anonymous definitions. Explicit declaration of the module identifier is a better practice.
+	> **Why:** For simplistic **#optimization**. Aggregate your files, and you're done with optimization. I also do believe explicit declaration of the module identifier is a better practice.
 
 2. With respect to the AMDJS implementation, it does not create a `define.amd` property.
 
