@@ -19,7 +19,7 @@ This file sets up the package configuration
 
 ### `app/`
 
-It is recommended to be at the same level as the `bootstrap.js` file and contains all the scripts related to your package so it is easier to **#optimize** later on.
+It is recommended to be at the same level as the `bootstrap.js` file and contains all the scripts related to your package so it is easier to [optimize](Optimization) later on.
 
 ### `app/modules` and `app/models`
 
