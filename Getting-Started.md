@@ -34,4 +34,4 @@ Check out the `demo/js/package` for an example of creating multiple packages @ [
 
 From this demo sample, there are 3 separate packages: `globals`, `plugins`, and `site`.
 
-Also, to emphasize, packages does not need to be on the same folder level, they can be anywhere. This is just for demo purposes.
+Also, _packages do not need to be on the same folder level, they can be anywhere_. This is just for demo purposes.
