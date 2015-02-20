@@ -14,6 +14,6 @@ The needs:
 
 * Be able to have multiple applications/packages spanning on different files
 
-* Be CDN-first friendly
+* Be CDN friendly
 
 ***As of this writing:*** Modul R is being rolled out incrementally at this author's current occupation, replacing legacy applications.
