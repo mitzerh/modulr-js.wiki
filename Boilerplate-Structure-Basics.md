@@ -1,5 +1,16 @@
 # Recommendation Keynotes
 
+Looking back at the recommended folder structure:
+
+```
+basic/
+     - app/
+         + models/
+         + modules/
+         main.js         			   
+     bootstrap.js         
+```
+
 The example boilerplate path/file structure have some key points to take note of:
 
 ### `bootstrap.js`
