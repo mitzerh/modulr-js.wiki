@@ -39,3 +39,25 @@ SamplePackage.define("[moduleId]", [dependencyArray], [callabckFunction]);
 
 In this method, you do not need to declare the `instanceId` since you are already using the package instance's `define()` method.
 
+
+## Examples
+
+```js
+// bootstrap.js
+var SamplePackage = Modulr.config({
+    instance:"MyFirstPackage"
+    . . .
+});
+
+// define with Modulr.define
+Modulr.define("MyFirstPackage:modules/foobar", ["jquery"], function(){
+    return "Hello Web!";
+});
+
+// define with package variable
+SamplePackage.define("modules/foobar", ["jquery"], function(){
+    return "Hello Web!";
+});
+```
+
+Check out or run the [Demo](Examples#running-the-demo) for more details.
