@@ -41,7 +41,7 @@ And when you check the `script` includes for example on the demo file [https://g
     <title>Modulr Demo: Packages Prod</title>
     <meta name="description" content="" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <-- here are the agreggated file packages -->
+    <!-- here are the agreggated files -->
     <script src="js/modulr.js"></script>
     <script src="js/aggregate/site.js"></script>
     <script src="js/aggregate/plugins.js"></script>
@@ -55,4 +55,6 @@ And when you check the `script` includes for example on the demo file [https://g
 </body>
 </html>
 ```
+
+Essentially, you just need to aggregate the files for your applications!
 
