@@ -18,9 +18,11 @@ A quick rundown of the differences of **Modul R** based on the AMDJS documentati
 
 ## Why not just use RequireJS?
 
-**Modul R introduces the concept of packaged instances.** Packaged instances are independent, but can communicate with other packages. Unlike RequireJS, modules/instances can be from other aggregated files included. Applications, especially large-scale implementations that requires multiple files, can benefit from this.
+**Modul R introduces the concept of packaged instances.** Packaged instances are independent, but can communicate with other packages. Modules/instances don't need to be on the same aggregated/optimized files. Applications, especially large-scale implementations that requires to split application architecture in multiple files, can benefit from this.
 
-A large-scale development implementation example, at my current employment where we have to maintain multiple sites and sharing a global/shared file, site/channel file, and template specific files. 
+A large-scale development implementation example, is where one development would have to maintain multiple sites which share global/shared files, site/channel files, and template specific files. 
+
+Example:
 
 ```html
 <!-- global files shared across multiple applications -->
@@ -33,12 +35,12 @@ A large-scale development implementation example, at my current employment where
 
 > **Why do you have to separate files? Can you just aggregate them all like how r.js does it for RequireJS?**
 > One of the very important reasons why, is CDN delivery. As with all very high traffic sites,
->  caching is critical. In separating files, we can ensure that updates to code can propagate 
+>  caching is critical. In separating files, it can ensure that updates to code can propagate 
 >  consistently in the CDN network. Multiple files mitigate the risk of site-wide issues in an 
 >  unlikely event of bad code deployments.
 
 
-**Base assumption of Modul R is that you have a CDN domain.** Advantages of CDNs are well documented, and one thing to point out here and will not really elaborate, is cookie-less requests reducing bandwidth costs. Websites with CDN typically sets up their static assets in a different dedicated domain. **Modul R** gives you an option to configure your bootstraps with a base domain where all your javascript paths will be coming from.
+**Base assumption of Modul R is that you have a CDN domain.** Advantages of CDNs are well documented, and one thing to point out here and not really elaborate, is cookie-less requests reducing bandwidth costs. Websites with CDN typically sets up their static assets in a different dedicated domain. **Modul R** gives you an option to configure your bootstraps with a base domain where all your javascript paths will be coming from.
 
 ```js
 /** example bootstrap from a site //www.hmabesa.com **/
@@ -52,11 +54,16 @@ var GlobalPackage = Modulr.config({
 });
 ```
 
+## Why not CommonJS Spec (like Browserify)
+
+Not a fan, it's a matter of preference. And just like how the author was put off with the r.js optimization process, developing modular js should not require a developer to always run some extra overhead process just to build these optimized files every time updates are made while in development phases of an application.
+
+
 ## The Needs
 
-A very particular use-case that the author have found to be a limitation of what he wanted to do in RequireJS, which is the main reason why **Modul R** was created, is creating multiple applications and their interaction.
+The very particular use-case that the author have found to be a limitation of what he wanted to do in RequireJS, which is the main reason why **Modul R** was created, is creating multiple applications in different optimized/aggregated files, and the interaction between applications.
 
-Also, RequireJS has too much configuration, and a lot more case-specific setup that isn't really need for the website the author is currently architecting. 
+Also, RequireJS has too much configuration, and a lot of case-specific setup that isn't really need for the website the author is currently architecting. 
 
 The needs:
 
@@ -68,4 +75,6 @@ The needs:
 
 * Be CDN friendly
 
-***As of this writing:*** Modul R is being rolled out incrementally at this author's current occupation, replacing legacy applications.
+## Looking Forward
+
+***As of this writing:*** Modul R is being rolled out incrementally at this author's current work, replacing legacy applications. 
