@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[Getting Started]]
-  * [Structure Basics](Boilerplate Structure Basics)
+  * [Structure Basics](Folder Structure Basics)
   * [[Bootstrap File]]
   * [[Configuration]]
   * [[Examples]]
