@@ -40,7 +40,7 @@ Example:
 >  unlikely event of bad code deployments.
 
 
-**Base assumption of Modul R is that you have a CDN domain.** Advantages of CDNs are well documented, and one thing to point out here and not really elaborate, is cookie-less requests reducing bandwidth costs. Websites with CDN typically sets up their static assets in a different dedicated domain. **Modul R** gives you an option to configure your bootstraps with a base domain where all your javascript paths will be coming from.
+**Base assumption of Modul R is that you have a CDN domain.** Advantages of CDNs are well documented, and one thing to point out here and not really elaborate, is cookie-less requests reducing bandwidth costs. Websites with CDN typically sets up their static assets in a different dedicated domain. **Modul R** gives you an option to configure your bootstraps with a base domain host where all your javascript paths will be coming from.
 
 ```js
 /** example bootstrap from a site //www.hmabesa.com **/
