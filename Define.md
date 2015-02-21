@@ -1,6 +1,6 @@
 ## Defining Modules
 
-Module definitions in **Modul R** follows [AMDJS](https://github.com/amdjs/amdjs-api/wiki/AMD#api-specification) conventions for module definitions, but with certain differences (see [Home](Home#differences-from-amdjs)). 
+Module definitions in **Modul R** follows [AMDJS](https://github.com/amdjs/amdjs-api/wiki/AMD#api-specification) specifications, but with certain differences (see [Home](Home#differences-from-amdjs)). 
 
 There are 2 ways of defining modules:
 
