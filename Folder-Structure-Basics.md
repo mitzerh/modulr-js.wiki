@@ -11,7 +11,7 @@ basic/
      - bootstrap.js         
 ```
 
-The example boilerplate path/file structure have some key points to take note of:
+The key points to take note:
 
 ### `bootstrap.js`
    
