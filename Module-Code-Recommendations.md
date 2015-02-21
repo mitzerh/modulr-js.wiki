@@ -52,15 +52,15 @@ Modulr.define("SitePackage:modules/foobar", [
 
 Recommendations:
 
-* List dependency array ***vertically*** instead of horizontally.
+* List the dependency array ***vertically*** instead of horizontally.
 
   > Ideal when a module has a lot of dependencies. It will be easy to keep track of all the dependencies
 
 * Take advantage of `require` to manage access to dependencies
 
-  > When you have a long list of dependencies, it is hard to just rely on defining each dependency as an `argument` of your `callback` function. This is because you have to ***maintain the correct order of dependencies*** for your arguments. A common issue that remedies this way of access is when you have to move module dependencies around and you forgot to re-order the function arguments.
+  > When you have a long list of dependencies, it is hard to just rely on defining each dependency as an `argument` of your `factory`. This is because you have to ***maintain the correct order of dependencies*** for your arguments. A common issue that remedies this way of access is when you have to move module dependencies around and you forgot to re-order the function arguments.
 
-  > With this recommendation, you should only define the arguments of the very most common dependencies that are most likely to not ever change. In this example, aside from `require` - are `jquery`, and `lodash`.
+  > With this recommendation, you should only define the arguments of the very most important dependencies that are most likely to not ever change. In this example, aside from `require` - are `jquery`, and `lodash`.
 
 ### FAQ
 
