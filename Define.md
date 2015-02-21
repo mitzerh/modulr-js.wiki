@@ -7,7 +7,7 @@ There are 2 ways of defining modules:
 **1. Using the generic `Modulr.define` function.**
 
 ```js
-Modulr.define("[instanceId]:[moduleId]", [dependencyArray], [callabckFunction]);
+Modulr.define("[instanceId]:[moduleId]", [dependencyArray], [factory]);
 ```
 
 * **`instanceId`**
