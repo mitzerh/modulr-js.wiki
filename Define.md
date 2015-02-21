@@ -26,11 +26,11 @@ Modulr.define("[instanceId]:[moduleId]", [dependencyArray], [callabckFunction]);
 
 * **`dependencyArray`**
 
-  The array list of modules dependencies
+  The array list of module dependencies
 
-* **`callback`**
+* **`factory`**
 
-  **(optional)** The callback function to run
+  The function instantiated for the module
 
 **2. Using the variable you have instantiated.**
 
@@ -42,7 +42,7 @@ var SamplePackage = Modulr.config({
 });
 
 // in your module.js file
-SamplePackage.define("[moduleId]", [dependencyArray], [callabckFunction]);
+SamplePackage.define("[moduleId]", [dependencyArray], [factory]);
 ```
 
 In this method, you do not need to declare the `instanceId` since you are already using the package instance's `define()` method.
