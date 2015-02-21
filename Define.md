@@ -18,11 +18,11 @@ Modulr.define("[instanceId]:[moduleId]", [dependencyArray], [callabckFunction]);
 
   The name of the module in this breakdown: `"[relativePathToFile]/[fileName]"`
 
-  The same principles with AMDJS/RequireJS module naming convention. 
+  The same principles with AMDJS when naming modules explicitly. 
 
-  **Q:** What's the advantage of having to explicitly name my modules vs. AMDJS/RequireJS?
+  **Q:** Why it needs to be explicitly defined?
 
-  **A:** You don't have to complicate things with having to run a separate build process (**r.js**) with another set of configuration to [optimize](Optimization).
+  **A:** There are no optimizer scripts (like r.js) overhead; and because of the multi-package implementation, `instanceId`'s play an important role in module definitions. 
 
 * **`dependencyArray`**
 
