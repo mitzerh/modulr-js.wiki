@@ -2,7 +2,7 @@
 
 * ###**`instance`**
 
-   **(required)** The unique identifier of your application package. This is what you will define in other package configs for importing.
+   **(required)** The unique identifier of your application package. This is what you will define in other package configs to import your application.
 
 ```js
 // requirement: string; alphanumeric; 
@@ -12,7 +12,7 @@ instance: "ex.ample"
 
 * ###**`baseDomain`**
   
-  **(optional)** The domain for your js files. This is useful for CDN hosted assets. When not defined, its relative to what domain your page is.
+  **(optional)** The domain for your js files. This is useful for CDN hosted assets. When not defined, it is relative to what domain your page is.
 
 ```js
 // requirement: valid url prefix
