@@ -15,7 +15,7 @@ The key points to take note:
 
 ### `bootstrap.js`
    
-This file sets up the package configuration
+This file sets up the configuration and initializes the package
 
 ### `app/`
 
