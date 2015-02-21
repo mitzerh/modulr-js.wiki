@@ -89,7 +89,7 @@ packages: {
 }
 ```
 
-  **Q:** Why can't I just name the packageId something else
+  **Q:** Why can't I just name the instanceId something else
 
   **A:** That is what **Modul R** uses to check the list of packages, to verify that the imported package has been initialized.
 
