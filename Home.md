@@ -77,4 +77,5 @@ The needs:
 
 ## Looking Forward
 
-***As of this writing:*** Modul R is being rolled out incrementally at this author's current work, replacing legacy applications. 
+***As of this writing:*** **Modul R** is being rolled out incrementally replacing legacy applications at the author's current work. 
+
