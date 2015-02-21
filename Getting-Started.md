@@ -7,9 +7,9 @@ js/modulr.js
 js/modulr.min.js
 ```
 
-The latest stable release will always be at [https://github.com/mitzerh/ModulR/tree/master/js](https://github.com/mitzerh/ModulR/tree/master/js).
+The latest stable release will always be at [`Master` branch](https://github.com/mitzerh/ModulR/tree/master/js).
 
-# Boilerplate Structure
+# Recommended Folder Structure
 
 When just starting, this is a recommended folder structure for creating a package of your application.
 
@@ -24,9 +24,7 @@ basic/
          + modules/
          - main.js         			   
      - bootstrap.js         
-```
-
-You can go all out and do an MVC folder structure, but the idea behind **Modul R** is creating packages. You don't have to put all your eggs in one basket! 
+``` 
 
 Check out the `demo/js/package` for an example of creating multiple packages @ [https://github.com/mitzerh/ModulR/tree/master/demo/js/package](https://github.com/mitzerh/ModulR/tree/master/demo/js/package):
 
