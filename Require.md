@@ -4,17 +4,17 @@ Require is pretty straight-forward, nothing different from AMDJS/RequireJS.
 
 ```js
 // using Modulr.require
-Modulr.require([dependencyArray], [callback]);
+Modulr.require([dependencyArray], [factory]);
 
 // using package variable
-MyPackage.require([dependencyArray], []);
+MyPackage.require([dependencyArray], [factory]);
 ```
 
 * **`dependencyArray`**
 
   The array list of modules dependencies
 
-* **`callback`**
+* **`factory`**
 
   **(optional)** The callback function to run
 
