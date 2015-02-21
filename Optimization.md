@@ -56,5 +56,5 @@ And when you check the `script` includes for example on the demo file [https://g
 </html>
 ```
 
-Essentially, you just need to aggregate the files for your applications!
+Essentially, you just need to aggregate the files for your applications.
 
