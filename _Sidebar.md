@@ -11,3 +11,4 @@
   * [Modulr.require](Require)
   * [Recommendations](Module Code Recommendations)
 * [[Optimization]]
+* [[Helpers]]
