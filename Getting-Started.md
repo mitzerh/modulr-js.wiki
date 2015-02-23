@@ -7,7 +7,7 @@ js/modulr.js
 js/modulr.min.js
 ```
 
-The latest stable release will always be at [`Master` branch](https://github.com/mitzerh/ModulR/tree/master/js).
+The latest stable release will always be tagged, found on [[Home]].
 
 # Recommended Folder Structure
 
