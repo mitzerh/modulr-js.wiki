@@ -80,8 +80,8 @@ The needs:
 
 This flavor of **AMD** may not be your cup of tea, but the author feels that open-sourcing this script is the right thing to do.
 
-**Modul R** is currently being rolled out incrementally, replacing legacy applications at the author's current work. With a QA resource team, a team of javascript developer colleagues, and being used on very high traffic websites the author hopes to achieve further optimizations to the code through rigorous testing and application.
+**Modul R** is currently being rolled out incrementally, replacing legacy applications at the author's current work. With a QA resource team, a team of javascript developer colleagues, and being used on very high traffic websites -- the author hopes to achieve further optimizations to the code through rigorous testing and application.
 
-Please, any suggestions and recommendations are most welcome: hmabesa@gmail.com
+Please, any suggestions or recommendations are most welcome: hmabesa@gmail.com
 
 
