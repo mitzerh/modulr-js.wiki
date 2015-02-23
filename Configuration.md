@@ -63,7 +63,7 @@ shim: {
         src: "//cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js",
         exports: "jQuery.cookie"
     },
-    // shim files in your asset folder
+    // shim files on the same domain host
     {
         deps: ["jquery"],
         src: "/mystatic/assets/js/jquery/plugin/awesome.js",
