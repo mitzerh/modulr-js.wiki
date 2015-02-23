@@ -21,7 +21,7 @@ baseDomain: "//cdn.mysite.com/"
 
 * ###**`baseUrl`**
 
-  **(optional)** The base path of your package. This is where your base folder for your application package. Useful if your application is in levels-deep of folder path
+  **(optional)** The base path of your package. This is the base folder of where all the necessary js files are located. Useful if your application is in levels-deep of folder path
 
 ```js
 // requirement: valid path
