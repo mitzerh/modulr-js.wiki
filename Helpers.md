@@ -1,6 +1,10 @@
 ## Helper Functions
 
-Currently there is one helper function that should be useful for you:
+
+* ###**`Modulr.version`**
+  The version your page is using.
+
+  > Note that in the case the the page tries to load multiple **Modulr** instances, the first loaded instance is used, the rest are ignored.
 
 * ###**`Modulr.getLoadedScripts()`**
 
