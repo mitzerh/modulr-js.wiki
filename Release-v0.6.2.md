@@ -22,12 +22,15 @@ The problem is when more and more instances/packages are created, we keep on rep
 ```js
 // bootstrap.js
 {
+    // master file path
+    masterFile: "/path/to/master.js",
+    // packages already mapped in master file
     packages: ["site", "globals", "plugins"]
 }
 ```
 
 ```js
-// master.js file
+// master.js file mapping
 
 Modulr.loadPackageList({
     "site": "/app/site/bootstrap.js",
