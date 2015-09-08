@@ -1,6 +1,7 @@
 ### Contents
 
 * [[Home]]
+* [[Release Notes]]
 * [[Getting Started]]
   * [Structure Basics](Folder Structure Basics)
   * [[Bootstrap File]]
