@@ -2,7 +2,7 @@
 
 **Latest Stable version: [v0.5.7](https://github.com/mitzerh/ModulR/tree/v0.5.7-stable)**
 
-**Latest Release version: [v0.5.8](https://github.com/mitzerh/modulr-js/tree/master)**
+**Latest Release version: [v0.5.8](https://github.com/mitzerh/modulr-js/tree/v0.5.8)**
 
 An asynchronous module definition framework loosely based on the principles of [AMDJS](https://github.com/amdjs/amdjs-api/wiki/AMD) and similar in configuration and application to [RequireJS](http://requirejs.org/). 
 
