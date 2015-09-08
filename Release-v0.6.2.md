@@ -2,7 +2,7 @@
 
 - ***config property `masterFile` added.***
 
-Adding a master file, initial usage is for all packages paths to be defined in one place instead of repeating within bootstraps.
+Adding a master file, initial usage is for all packages path mapping, to be defined in one place instead of repeating within bootstraps.
 
 _Example:_
 
