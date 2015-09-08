@@ -105,6 +105,37 @@ packages: {
 
   **A:** **Modul R** will not load the `bootstrap.js` files of imported packages that have been instantiated already.
 
+* ###**`masterFile`**
+
+  ***NOTE:*** as of **[v0.6.2](Release v0.6.2)**, a `masterFile` property has been added to define package bootstraps in one location.
+
+```js
+// bootstrap.js
+{
+    masterFile: "/path/to/master.js",
+    packages: ["site", "globals", "plugins"]
+}
+```
+
+```js
+// master.js file
+Modulr.loadPackageList({
+    "site": "/app/site/bootstrap.js",
+    "globals": "/app/globals/bootstrap.js",
+    "plugins": "/app/plugins/bootstrap.js"
+});
+```
+
+  **Q:** Can we still use the old method?
+
+  **A:** Yes you still can.
+
+***
+
+  **Q:** Is there a way to check what the mapping of the package paths are from the browser?
+
+  **A:** Yes, via: `Modulr.getPackageListInfo()`.
+
 ## Example
 
 So a full example of all the configurations combined will look like:
