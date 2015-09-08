@@ -26,7 +26,7 @@ The problem is when more and more instances/packages are created, we keep on rep
 }
 ```
 
-```
+```js
 // master.js file
 
 Modulr.loadPackageList({
