@@ -2,9 +2,9 @@
 
 Documenting official stable release builds here.
 
-- **[v0.7.0](Release v0.7.0)**
+- **[v0.7.0](Release v0.7.0-dev)**
 
-  - add page-level call for modules *(documentation to follow)*
+  - **development:** add page-level call for modules *(documentation to follow)*
 
 ***
 
