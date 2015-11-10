@@ -1,4 +1,4 @@
-# Release: v0.6.2
+# Release: v0.6.1
 
 - ***config property `masterFile` added.***
 
