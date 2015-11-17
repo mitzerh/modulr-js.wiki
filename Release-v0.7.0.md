@@ -38,6 +38,9 @@ When `module->resource` is called from a module that does not have a page-level 
 
 . . .
 
+    "require",
+    "module->resource"
+
 ], function(require) {
     var resource = require("module->resource");
 
