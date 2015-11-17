@@ -32,7 +32,7 @@ Modulr.define("sites:modules/foo-bar", [
 
 When `module->resource` is called from a module that does not have a page-level module execution, it returns `null`.
 
-**NOTE:** For now, the only way you can access the `resource` object is passing it via the function arguments, you cannot do this:
+**NOTE:** For now, the only way you can access the `resource` object is passing it via the function arguments. You cannot pass it through require() dependency calls:
 
 ```js
 
@@ -42,6 +42,7 @@ When `module->resource` is called from a module that does not have a page-level 
     "module->resource"
 
 ], function(require) {
+    // this will not work
     var resource = require("module->resource");
 
 . . .
