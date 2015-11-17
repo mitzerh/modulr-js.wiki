@@ -32,3 +32,17 @@ Modulr.define("sites:modules/foo-bar", [
 
 When `module->resource` is called from a module that does not have a page-level module execution, it returns `null`.
 
+**NOTE:** For now, that is the only way you can access the resource object, you cannot do this:
+
+```js
+
+. . .
+
+], function(require) {
+    var resource = require("module->resource");
+
+. . .
+
+});
+
+```
