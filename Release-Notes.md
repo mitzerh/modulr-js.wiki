@@ -2,6 +2,19 @@
 
 Documenting official stable release builds here.
 
+- **[v0.7.1](Release v0.7.1)**
+
+  - add option to still include packages that are not in the `masterFile` by defining an object key-value pair.
+
+  ```js
+  packages: [
+    "package-in-masterFile",
+    { "package-not-in-masterFile": "/path/to/package.js"
+  ]
+  ```
+
+
+
 - **[v0.7.0](Release v0.7.0)**
 
   - **development:** add page-level call for modules *(documentation to follow)*
