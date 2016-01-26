@@ -1,6 +1,6 @@
 # Modul R
 
-**Latest Stabe/Release version: [v0.6.1](https://github.com/mitzerh/modulr-js/tree/v0.6.1)**
+**Latest Stabe/Release version: [v0.6.2](https://github.com/mitzerh/modulr-js/tree/v0.6.2)**
 
 **Latest Active [Development](https://github.com/mitzerh/modulr-js/tree/version/0.7.x) version: [v0.7.1](Release v0.7.0)**
 
