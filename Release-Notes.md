@@ -2,8 +2,8 @@
 
 Documenting official stable release builds here.
 
-- **[v0.7.1](Release v0.7.1) / [v0.6.2](Release v0.6.2)**
-
+- **v0.7.1 / v0.6.2**
+  - minor release for both ***development*** and ***stable*** version
   - add option to still include packages that are not in the `masterFile` by defining an object key-value pair.
 
   ```js
