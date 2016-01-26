@@ -4,6 +4,8 @@
 
 Adding a master file, initial usage is for all packages path mapping, to be defined in one place instead of repeating within bootstraps.
 
+**Note: see important note at the bottom with an additional update for this release.**
+
 _Example:_
 
 ```js
@@ -40,3 +42,26 @@ Modulr.loadPackageList({
 ```
 
 With a master config file, we can change package bootstrap references in one place.
+
+---
+**IMPORTANT:** as of `v0.6.2` you can add key-value object pair in the `packages` array if an instance is not required to be in the master file.
+
+_Example:_
+
+```js
+// bootstrap.js
+{
+    // master file path
+    masterFile: "/path/to/master.js",
+    // packages already mapped in master file
+    packages: [
+        "site",
+        "globals",
+        "plugins",
+        // key-value pair if it's not in the master file
+        { "package-not-in-masterFile": "/path/to/package/bootstrap.js"
+    ]
+}
+```
+
+
