@@ -9,7 +9,7 @@ Documenting official stable release builds here.
   ```js
   packages: [
     "package-in-masterFile",
-    { "package-not-in-masterFile": "/path/to/package/bootstrap.js"
+    { "package-not-in-masterFile": "/path/to/package/bootstrap.js" }
   ]
   ```
 
