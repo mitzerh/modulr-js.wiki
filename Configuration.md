@@ -128,7 +128,23 @@ Modulr.loadPackageList({
 
   **Q:** Can we still use the old method?
 
-  **A:** Yes you still can.
+  **A:** Yes you still can. In fact, you can combine the master setup boostraps, with non-master bootstraps:
+
+```js
+{
+    masterFile: "/path/to/master.js",
+    packages: [
+        "site",
+        "globals",
+        "plugins",
+        {
+            "package_foo": "/path/too/package_foo/bootstrap.js",
+            "package.bar": "/path/too/package.bar/bootstrap.js"
+        }
+        
+    ]
+}
+```
 
 ***
 
