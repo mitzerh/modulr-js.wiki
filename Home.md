@@ -66,7 +66,7 @@ Not a fan, it's a matter of preference. And just like how the author was put off
 
 The very particular use-case that the author have found to be a limitation of what he wanted to do in RequireJS, which is the main reason why **Modul R** was created, is creating multiple applications in different optimized/aggregated files, and the interaction between applications.
 
-Also, RequireJS has too much configuration, and a lot of case-specific setup that isn't really need for the website the author is currently architecting. 
+Also, RequireJS has too much configuration, and a lot of case-specific setup that isn't really needed for the website the author is currently architecting. 
 
 The needs:
 
