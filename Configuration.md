@@ -128,7 +128,7 @@ Modulr.loadPackageList({
 
   **Q:** Can we still use the old method?
 
-  **A:** Yes you still can. In fact, you can combine the master setup boostraps, with non-master bootstraps:
+  **A:** Yes you still can. In fact, you can combine the master setup bootstraps, with non-master bootstraps:
 
 ```js
 {
