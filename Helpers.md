@@ -13,3 +13,7 @@
   ![](https://github.com/mitzerh/ModulR/blob/master/img/helper-getloadedscripts.png)
 
   This can also help during [[Optimization]] to include specific files in your aggregation, the files found in other different paths of shim files you host.
+
+* ###**`Modulr.setReady()`**
+
+  You can use this to execute Modulr `ready` state prior to the DOM ready event. Useful if you want to execute inline, at the bottom of your `<body>` tag.
