@@ -2,7 +2,7 @@
 
 Documenting official stable release builds here.
 
-- **v0.7.1.1 / v0.6.2.1**
+- **v0.7.1.1 / v0.6.3.1**
   - bugfix: [Pull Request #37](https://github.com/mitzerh/modulr-js/pull/37)
 
 - **v0.7.1 / v0.6.2**
