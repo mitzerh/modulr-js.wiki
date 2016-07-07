@@ -1,6 +1,8 @@
 # Modul R
 
-**Download Latest Stabe/Release version [v1.0](https://github.com/mitzerh/modulr-js/tree/v1.0):** [`modulr.js`](https://raw.githubusercontent.com/mitzerh/modulr-js/v1.0/js/modulr.js) | [`modulr.min.js`](https://raw.githubusercontent.com/mitzerh/modulr-js/v1.0/js/modulr.min.js)
+**Latest Stabe/Release version [v1.0](https://github.com/mitzerh/modulr-js/tree/v1.0):** [`modulr.js`](https://raw.githubusercontent.com/mitzerh/modulr-js/v1.0/js/modulr.js) | [`modulr.min.js`](https://raw.githubusercontent.com/mitzerh/modulr-js/v1.0/js/modulr.min.js) | [[Release Notes]]
+
+
 
 An asynchronous module definition framework loosely based on the principles of [AMDJS](https://github.com/amdjs/amdjs-api/wiki/AMD) and similar in configuration and application to [RequireJS](http://requirejs.org/). 
 
