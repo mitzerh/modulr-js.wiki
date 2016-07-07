@@ -2,6 +2,11 @@
 
 Documenting official stable release builds here.
 
+- ## v1.0
+  - from stable `v0.6.3.1` build
+  - **deprecated**: `v0.7` project: add page-level call for modules.
+  - minor update: remove log warning if package is not in master file
+
 - **v0.7.1.1 / v0.6.3.1**
   - bugfix: [Pull Request #37](https://github.com/mitzerh/modulr-js/pull/37)
 
