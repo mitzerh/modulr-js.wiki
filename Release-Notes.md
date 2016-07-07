@@ -2,6 +2,9 @@
 
 Documenting official stable release builds here.
 
+- **v0.7.1.1 / v0.6.2.1**
+  - bugfix: [Pull Request #37](https://github.com/mitzerh/modulr-js/pull/37)
+
 - **v0.7.1 / v0.6.2**
   - minor release for both ***development*** and ***stable*** version
   - add option to still include packages that are not in the `masterFile` by defining an object key-value pair.
