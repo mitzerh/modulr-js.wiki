@@ -2,13 +2,15 @@
 
 Documenting official stable release builds here.
 
-- ## v1.0
+- **v1.0**
   - release date: 07/06/2016
   - from stable `v0.6.3.1` build
   - **deprecated**: `v0.7` project: add page-level call for modules.
   - minor update: remove log warning if package is not in master file
 
 After more than a year since first production release and application in a high traffic site, the latest build can be marked as an official version 1.0 release.
+
+---
 
 - **v0.7.1.1 / v0.6.3.1**
   - 07/06/2016
