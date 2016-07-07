@@ -13,7 +13,7 @@ After more than a year since first production release and application in a high 
 ---
 
 - **v0.7.1.1 / v0.6.3.1**
-  - 07/06/2016
+  - release date: 07/06/2016
   - bugfix: [Pull Request #37](https://github.com/mitzerh/modulr-js/pull/37)
 
 - **v0.7.1 / v0.6.2**
