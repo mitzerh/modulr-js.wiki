@@ -16,7 +16,7 @@ Modulr.define("[instanceId]:[moduleId]", [dependencyArray], [factory]);
 
 * **`moduleId`**
 
-  The name of the module in this breakdown: `"[relativePathToFile]/[fileName]"`
+  The name of the module in this breakdown: `"[relativeAppPathToFile]/[fileName]"`
 
   The same principles with AMDJS when naming modules explicitly. 
 
