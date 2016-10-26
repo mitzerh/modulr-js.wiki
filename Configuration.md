@@ -152,6 +152,36 @@ Modulr.loadPackageList({
 
   **A:** Yes, via: `Modulr.getPackageListInfo()`.
 
+
+* ###**`cacheParam`**
+  
+  **(optional)** Add browser cache busting string to all your application script requests. This can either be a `string` or a `boolean` **true**
+
+```js
+cacheParam: true
+// adds: foobar.js?12345
+
+cacheParam: "_bs"
+// adds: foobar.js?_bs=12345
+```
+
+  **Q:** Can you load `shim` files without the cache string?
+
+  **A:** Yes, set `noCacheString` to **true**.
+
+```js
+shim: {
+    // jquery 1.11.2 @ google cdn
+    "jquery": {
+        src: "//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js",
+        exports: "jQuery",
+        noCacheString: true // don't add browser cache query string
+     }
+     ...
+}
+```
+
+
 ## Example
 
 So a full example of all the configurations combined will look like:
@@ -181,7 +211,8 @@ var sample = Modulr.config({
         // jquery 1.11.2 @ google cdn
         "jquery": {
             src: "//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js",
-            exports: "jQuery"
+            exports: "jQuery",
+            noCacheString: true // don't add browser cache query string
         },
         // jquery cookie @ cloudflare cdn
         "jquery.cookie": {
@@ -195,6 +226,7 @@ var sample = Modulr.config({
             src: "/mystatic/assets/js/jquery/plugin/awesome.js",
             exports: "jQuery.fn.awesome"
         }
-    }
+    },
+    cacheParam: true
 });
 ```
