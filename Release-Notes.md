@@ -2,6 +2,11 @@
 
 Documenting official stable release builds here.
 
+- **v1.1**
+  - release date: 07/06/2016
+  - enhancement: [ToDo: add browser cache buster string](https://github.com/mitzerh/modulr-js/issues/43)
+  - wiki documentation @ [`cacheParam`](https://github.com/mitzerh/modulr-js/wiki/Configuration#cacheparam)
+
 - **v1.0**
   - release date: 07/06/2016
   - from stable `v0.6.3.1` build
