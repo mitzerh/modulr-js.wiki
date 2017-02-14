@@ -4,8 +4,8 @@ Documenting official stable release builds here.
 
 - **v1.2**
   - release date: 02/14/2017
-  - Instantiating already defined packages will no longer throw an error, but will just return the package, ignoring any config changes
-  - Pull Request [#44](//github.com/mitzerh/modulr-js/pull/44)
+  - Instantiating already defined packages will no longer throw an error, but will just return the package, ignoring any config changes @ [#44](//github.com/mitzerh/modulr-js/pull/44)
+  - Fix: shim exports object traversing @ [#45](//github.com/mitzerh/modulr-js/pull/45)
 
 - **v1.1**
   - release date: 07/06/2016
