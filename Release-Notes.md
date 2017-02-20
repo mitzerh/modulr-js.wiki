@@ -2,17 +2,17 @@
 
 Documenting official stable release builds here.
 
-- **v1.2**
+- **v1.2.0**
   - release date: 02/14/2017
   - Instantiating already defined packages will no longer throw an error, but will just return the package, ignoring any config changes @ [#44](//github.com/mitzerh/modulr-js/pull/44)
   - Fix: shim exports object traversing @ [#45](//github.com/mitzerh/modulr-js/pull/45)
 
-- **v1.1**
+- **v1.1.0**
   - release date: 07/06/2016
   - enhancement: [Add browser cache buster string](https://github.com/mitzerh/modulr-js/issues/43)
   - wiki documentation @ [`cacheParam`](https://github.com/mitzerh/modulr-js/wiki/Configuration#cacheparam)
 
-- **v1.0**
+- **v1.0.0**
   - release date: 07/06/2016
   - from stable `v0.6.3.1` build
   - **deprecated**: `v0.7` project: add page-level call for modules.
