@@ -18,13 +18,13 @@
 
   You can use this to execute Modulr `ready` state prior to the DOM ready event. Useful if you want to execute inline, at the bottom of your `<body>` tag.
 
-* ###**`Instance.loadPackageList()`**
+* ###**`Instance.loadPackage([packages], [callback])`**
 
   In case-specific scenarios where you need to load a package not defined in your Instance's `config.packages`, you can use this function.
   
   ```js
   // example
-  Instance.loadPackageList({
+  Instance.loadPackage({
       "Another.Instance": "/path/to/instance/bootstrap.js"
   }, function(){
   	  Instance.require(["Another.Instance:modules/foo"], function(){
