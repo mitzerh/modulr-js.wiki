@@ -6,7 +6,7 @@ Documenting official stable release builds here.
   - release date: 02/22/2017
   - Update: **loadPackageList()** Instance function @ [#47](//github.com/mitzerh/modulr-js/pull/47)
   - Update: return require argument to **loadPackageList()** callback [#48](//github.com/mitzerh/modulr-js/pull/48)
-  - Hotfix: Instances have **loadPackage** [#49](//github.com/mitzerh/modulr-js/pull/48)
+  - Hotfix: Instances have **loadPackage()** [#49](//github.com/mitzerh/modulr-js/pull/48)
   - [Documentation @ Helper](https://github.com/mitzerh/modulr-js/wiki/Helpers#instanceloadpackage)
 - **v1.2.0**
   - release date: 02/14/2017
