@@ -6,31 +6,16 @@ The demo of a basic and _multi-package_ application is found in this repository.
 
 ## Running the demo
 
-The easiest way is via running node `http-server`. 
+Run the simple demo, to view on your localhost
 
-Install:
+```bash
+# run @ default port 9999
+npm run demo
 
-```
-npm install http-server -g
-```
-
-Go to the `demo/` folder:
-
-```
-cd demo
+# custom port:
+npm run demo 9898
 ```
 
-Run (e.g. port 1337):
-
-```
-http-server -p 1337
-```
-
-You should be able to load the demo in your browser via your localhost:
-
-```
-http://localhost:1337/
-```
-
+Local host: [http://localhost:9999/](http://localhost:9999/)
 
 
