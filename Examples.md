@@ -16,6 +16,6 @@ npm run demo
 npm run demo 9898
 ```
 
-Local host: [http://localhost:9999/](http://localhost:9999/)
+Access from your localhost: [http://localhost:9999/](http://localhost:9999/)
 
 
