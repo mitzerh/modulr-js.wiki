@@ -6,7 +6,7 @@ Documenting official stable release builds here.
   - release date: 02/22/2017
   - Update: **loadPackageList()** Instance function @ [#47](//github.com/mitzerh/modulr-js/pull/47)
   - Update: return require argument to **loadPackageList()** callback [#48](//github.com/mitzerh/modulr-js/pull/48)
-
+  - [Documentation @ Helper](https://github.com/mitzerh/modulr-js/wiki/Helpers#instanceloadpackagelist)
 - **v1.2.0**
   - release date: 02/14/2017
   - Instantiating already defined packages will no longer throw an error, but will just return the package, ignoring any config changes @ [#44](//github.com/mitzerh/modulr-js/pull/44)
