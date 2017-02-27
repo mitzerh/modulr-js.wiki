@@ -32,3 +32,7 @@
       });
   });
   ```
+
+* ###**`Modulr.setGlobalCacheParam([string_value])`**
+
+  When you need to append a query parameter to all scripts loaded by Modulr. By default, when defined, it will use "v" query parameter. You can use in combination with [`@cacheParam`](//github.com/mitzerh/modulr-js/wiki/Configuration#cacheparam) to use custom parameter name.
