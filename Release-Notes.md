@@ -7,6 +7,7 @@ Documenting official stable release builds here.
   - Update: Allow for multiple `masterFile` [#51](//github.com/mitzerh/modulr-js/pull/51)
   - Enhancement: Set a global Parameter variable: [#46](//github.com/mitzerh/modulr-js/issues/46)
   - wiki documentation @ [`Modulr.setGlobalCacheParam()`](//github.com/mitzerh/modulr-js/wiki/Helpers#modulrsetglobalcacheparamstring_value)
+  - wiki documentation @ [`Modulr.getGlobalCacheParam()`](//github.com/mitzerh/modulr-js/wiki/Helpers#modulrgetglobalcacheparam)
 
 - **v1.2.1**
   - release date: 02/22/2017
