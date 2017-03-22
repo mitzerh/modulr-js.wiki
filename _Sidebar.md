@@ -10,6 +10,6 @@
 * [[Modules]]
   * [Modulr.define](Define)
   * [Modulr.require](Require)
-  * [Recommendations](Module Code Recommendations)
+  * [Recommendations](Module-Code-Recommendations)
 * [[Optimization]]
 * [[Helpers]]
