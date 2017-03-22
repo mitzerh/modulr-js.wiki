@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Release Notes]]
 * [[Getting Started]]
-  * [Structure Basics](Folder Structure Basics)
+  * [Structure Basics](Folder-Structure-Basics)
   * [[Bootstrap File]]
   * [[Configuration]]
   * [[Examples]]
