@@ -1,8 +1,8 @@
 ## Configuration options
 
-* ###**`instance`**
+### `instance`
 
-   **(required)** The unique identifier of your application package. This is what you will define in other package configs to import your application.
+**(required)** The unique identifier of your application package. This is what you will define in other package configs to import your application.
 
 ```js
 // requirement: string; alphanumeric; 
@@ -10,29 +10,29 @@
 instance: "ex.ample"
 ```
 
-* ###**`baseDomain`**
+### `baseDomain`
   
-  **(optional)** The domain for your js files. This is useful for CDN hosted assets. When not defined, it is relative to what domain your page is.
+**(optional)** The domain for your js files. This is useful for CDN hosted assets. When not defined, it is relative to what domain your page is.
 
 ```js
 // requirement: valid url prefix
 baseDomain: "//cdn.mysite.com/"
 ```
 
-* ###**`baseUrl`**
+### `baseUrl`
 
-  **(required)** The base path of your package. This is the base folder of where all the necessary js files are located. Useful if your application is in levels-deep of folder path
+**(required)** The base path of your package. This is the base folder of where all the necessary js files are located. Useful if your application is in levels-deep of folder path
 
 ```js
 // requirement: valid path
 baseUrl: "/projects/amd/packages/deep/levels/"
 ```
 
-* ###**`paths`**
+### `paths`
 
-  **(optional)** Shortcuts to paths in a package. Useful when the folder paths gets too long. 
+**(optional)** Shortcuts to paths in a package. Useful when the folder paths gets too long. 
 
-  _Note_ that shortcuts are only used for dependency references and not for defining the id of a module.
+_Note_ that shortcuts are only used for dependency references and not for defining the id of a module.
 
 ```js
 // recommendation: to avoid unwanted override,
@@ -44,11 +44,11 @@ paths: {
 }
 ```
 
-* ###**`shim`**
+### `shim`
 
-  **(optional)** Defining non-amd scripts for use in the package.
+**(optional)** Defining non-amd scripts for use in the package.
 
-  Similar to RequireJS, but you don't need to define a separate path for a shim. You can simply define the source reference to the file you shim.
+Similar to RequireJS, but you don't need to define a separate path for a shim. You can simply define the source reference to the file you shim.
 
 ```js
 shim: {
@@ -72,13 +72,13 @@ shim: {
 }
 ```
 
-  **Q:** What if multiple packages will use the same file?
+**Q:** What if multiple packages will use the same file?
 
-  **A:** Only one instance of the shimmed file is loaded. Once the file is loaded, it will be used by all the other packages. And in an event where multiple bootstraps are executing while the file is still loading, a queue will handle the subsequent requests.
+**A:** Only one instance of the shimmed file is loaded. Once the file is loaded, it will be used by all the other packages. And in an event where multiple bootstraps are executing while the file is still loading, a queue will handle the subsequent requests.
 
-* ###**`packages`**
+### `packages`
 
-  **(optional)** Define other **Modul R** packages by referencing their bootstrap files.
+**(optional)** Define other **Modul R** packages by referencing their bootstrap files.
 
 ```js
 // format: "<instanceId>": "<bootstrapUrl>"
@@ -89,25 +89,25 @@ packages: {
 }
 ```
 
-  **Q:** Why can't I just name the instanceId something else?
+**Q:** Why can't I just name the instanceId something else?
 
-  **A:** That is what **Modul R** uses to check the list of packages, to verify that the imported package has been initialized.
-
-***
-
-  **Q:** What if the package is imported on multiple bootstraps
-
-  **A:** It will only get loaded once. The same concept with shim, or with any externally loaded scripts for that matter, a queue is created to ensure that there is no redundancy in loading the same file.
+**A:** That is what **Modul R** uses to check the list of packages, to verify that the imported package has been initialized.
 
 ***
 
-  **Q:** What if the `bootstrap.js` of an imported file is already part of an optimized/aggregated file that is on the page already?
+**Q:** What if the package is imported on multiple bootstraps
 
-  **A:** **Modul R** will not load the `bootstrap.js` files of imported packages that have been instantiated already.
+**A:** It will only get loaded once. The same concept with shim, or with any externally loaded scripts for that matter, a queue is created to ensure that there is no redundancy in loading the same file.
 
-* ###**`masterFile`**
+***
 
-  ***NOTE:*** as of **[v0.6.2](Release v0.6.2)**, a `masterFile` property has been added to define package bootstraps in one location.
+**Q:** What if the `bootstrap.js` of an imported file is already part of an optimized/aggregated file that is on the page already?
+
+**A:** **Modul R** will not load the `bootstrap.js` files of imported packages that have been instantiated already.
+
+### `masterFile`
+
+***NOTE:*** as of **[v0.6.2](Release v0.6.2)**, a `masterFile` property has been added to define package bootstraps in one location.
 
 ```js
 // bootstrap.js
@@ -126,9 +126,9 @@ Modulr.loadPackageList({
 });
 ```
 
-  **Q:** Can we still use the old method?
+**Q:** Can we still use the old method?
 
-  **A:** Yes you still can. In fact, you can combine the master setup bootstraps, with non-master bootstraps:
+**A:** Yes you still can. In fact, you can combine the master setup bootstraps, with non-master bootstraps:
 
 ```js
 {
@@ -148,14 +148,14 @@ Modulr.loadPackageList({
 
 ***
 
-  **Q:** Is there a way to check what the mapping of the package paths are from the browser?
+**Q:** Is there a way to check what the mapping of the package paths are from the browser?
 
-  **A:** Yes, via: `Modulr.getPackageListInfo()`.
+**A:** Yes, via: `Modulr.getPackageListInfo()`.
 
 
 * ###**`cacheParam`**
   
-  **(optional)** Add browser cache busting string to all your application script requests. This can either be a `string` or a `boolean` **true**
+**(optional)** Add browser cache busting string to all your application script requests. This can either be a `string` or a `boolean` **true**
 
 ```js
 cacheParam: true
@@ -165,9 +165,9 @@ cacheParam: "_bs"
 // adds: foobar.js?_bs=12345
 ```
 
-  **Q:** Can you load `shim` files without the cache string?
+**Q:** Can you load `shim` files without the cache string?
 
-  **A:** Yes, set `noCacheString` to **true**.
+**A:** Yes, set `noCacheString` to **true**.
 
 ```js
 shim: {
