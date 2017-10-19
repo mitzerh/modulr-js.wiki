@@ -2,22 +2,31 @@
 
 Documenting official stable release builds here.
 
+- **v1.2.4**
+  - release date: 09/07/2017
+  - enhancement: Set custom global cache conditions
+  - wiki documentation @ [`Modulr.setGlobalCacheCond()`](//github.com/mitzerh/modulr-js/wiki/Helpers#modulrsetglobalcachecond)
+  -   
+- **v1.2.3**
+  - never made it to an official master release. was used to test [`Modulr.setGlobalCacheCond()`](//github.com/mitzerh/modulr-js/wiki/Helpers#modulrsetglobalcachecond) and was quickly patched for updates at `v1.2.4`
+  - release date: 02/28/2017
+
 - **v1.2.2**
   - release date: 02/28/2017
-  - Update: Allow for multiple `masterFile` [#51](//github.com/mitzerh/modulr-js/pull/51)
-  - Enhancement: Set a global Parameter variable: [#46](//github.com/mitzerh/modulr-js/issues/46), [#52](//github.com/mitzerh/modulr-js/pull/52)
+  - update: Allow for multiple `masterFile` [#51](//github.com/mitzerh/modulr-js/pull/51)
+  - enhancement: Set a global Parameter variable: [#46](//github.com/mitzerh/modulr-js/issues/46), [#52](//github.com/mitzerh/modulr-js/pull/52)
   - wiki documentation @ [`Modulr.setGlobalCacheParam()`](//github.com/mitzerh/modulr-js/wiki/Helpers#modulrsetglobalcacheparamstring_value)
   - wiki documentation @ [`Modulr.getGlobalCacheParam()`](//github.com/mitzerh/modulr-js/wiki/Helpers#modulrgetglobalcacheparam)
 
 - **v1.2.1**
   - release date: 02/22/2017
-  - Update: **loadPackageList()** Instance function @ [#47](//github.com/mitzerh/modulr-js/pull/47)
-  - Update: return require argument to **loadPackageList()** callback [#48](//github.com/mitzerh/modulr-js/pull/48)
-  - Hotfix: Instances have **loadPackage()** [#49](//github.com/mitzerh/modulr-js/pull/48)
+  - update: **loadPackageList()** Instance function @ [#47](//github.com/mitzerh/modulr-js/pull/47)
+  - update: return require argument to **loadPackageList()** callback [#48](//github.com/mitzerh/modulr-js/pull/48)
+  - hotfix: Instances have **loadPackage()** [#49](//github.com/mitzerh/modulr-js/pull/48)
   - [Documentation @ Helper](//github.com/mitzerh/modulr-js/wiki/Helpers#instanceloadpackagepackages-callback)
 - **v1.2.0**
   - release date: 02/14/2017
-  - Instantiating already defined packages will no longer throw an error, but will just return the package, ignoring any config changes @ [#44](//github.com/mitzerh/modulr-js/pull/44)
+  - instantiating already defined packages will no longer throw an error, but will just return the package, ignoring any config changes @ [#44](//github.com/mitzerh/modulr-js/pull/44)
   - Fix: shim exports object traversing @ [#45](//github.com/mitzerh/modulr-js/pull/45)
 
 - **v1.1.0**
@@ -67,5 +76,3 @@ After more than a year since first production release and application in a high 
 - **[v0.5.8](Release v0.5.8)**  
   - release date: 02/23/2015
   - First production release version
-
-
