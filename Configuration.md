@@ -153,7 +153,7 @@ Modulr.loadPackageList({
 **A:** Yes, via: `Modulr.getPackageListInfo()`.
 
 
-* ###**`cacheParam`**
+### `cacheParam`
   
 **(optional)** Add browser cache busting string to all your application script requests. This can either be a `string` or a `boolean` **true**
 
