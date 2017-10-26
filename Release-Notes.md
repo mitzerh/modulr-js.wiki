@@ -9,7 +9,6 @@ Documenting official stable release builds here.
   -   
 - **v1.2.3**
   - never made it to an official master release. was used to test [`Modulr.setGlobalCacheCond()`](//github.com/mitzerh/modulr-js/wiki/Helpers#modulrsetglobalcachecond) and was quickly patched for updates at `v1.2.4`
-  - release date: 09/07/2017
 
 - **v1.2.2**
   - release date: 02/28/2017
