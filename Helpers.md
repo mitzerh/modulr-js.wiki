@@ -62,3 +62,16 @@ Sets up custom cache conditions for particular js files. This is ideal for situa
   ```
     
 The value of the `xxxxxx` in the example is a generated timestamp using your browser's date.
+
+### `Modulr.setExecuteListener()`
+
+When you need Modulr to execute after a certain condition. By default Modulr will execute on document ready, this is useful if you have scripts that needed to run first, post-document ready.
+
+```js
+// example
+Modulr.setExecuteListener(function(execute){
+	window.addEventListener('load', function(){
+	    execute();
+    }, false);
+});
+```
